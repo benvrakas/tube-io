@@ -31,10 +31,23 @@ The ducts and combs are parametric in the CPU, GPU and motherboard connector pin
 - `Cable Ducts CPU{8,12,16} GPU{8,12,16,24} Mobo24.step`: the full duct set for each CPU and GPU pin count, with the 24 pin motherboard connector.
 - `Cable Duct Comb {8,12,16,20,24}pin.step` and `Cable Comb External {8,12,16,20,24}pin.step`: wire combs for each pin count.
 
-## What is not included
+## Front panel
 
-The PC components themselves (motherboard, GPU, power supply, fans, pump, radiator and similar vendor
-models) are not published as separate parts. The full builds include simplified stand-ins for some of them.
+The front panel electronics are the circuit board taken out of a 3.5" floppy bay USB and audio panel:
+one USB Type-C port, two USB 3.0 Type-A ports and 3.5 mm headphone and microphone jacks.
+
+The listing originally used is no longer available. Similar current ones:
+
+- [M67K USB audio front panel (AliExpress)](https://www.aliexpress.us/item/3256812934983098.html)
+- [3.5 inch front panel USB C hub, 10 Gbps (Amazon)](https://www.amazon.com/dp/B0CXMF6CVM)
+
+Their boards have not been test-fitted in this design, so compare with the IO box model before printing.
+
+## PC component models
+
+Most vendor models of PC components (motherboard, GPU, power supply, fans, pump and similar) were not
+exported as separate parts. Some component geometry is still in this repository: there is a radiator STEP
+file, and the GPU layout, cooling and other assemblies, including the full builds, contain component models.
 
 ## Notes
 
