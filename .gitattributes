@@ -1,2 +1,4 @@
 *.step -text
 *.xlsx -text
+*.webp binary
+*.jpg binary
