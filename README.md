@@ -16,11 +16,15 @@ the geometry is published as **STEP** files that open in CAD tools and import in
 
 ## Assembly guide video
 
-> **Coming soon.** The full video isn't published yet. The link will appear here.
-> Until then, follow the [written assembly guide](docs/ASSEMBLY_GUIDE.md).
+<div align="center">
 
-<!-- VIDEO LINK: replace the note above with
-[![Watch the assembly guide](media/photos/side-ducts.jpg)](VIDEO_URL) -->
+<a href="https://youtu.be/C42VrdyJV8w"><img src="media/photos/side-ducts.jpg" width="80%" alt="Watch the assembly guide on YouTube"></a>
+
+**[▶ Watch the full assembly guide on YouTube](https://youtu.be/C42VrdyJV8w)**
+
+</div>
+
+The [written assembly guide](docs/ASSEMBLY_GUIDE.md) follows the same chapters.
 
 <div align="center">
 

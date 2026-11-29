@@ -1,6 +1,6 @@
 # Assembly guide
 
-The written version of the assembly guide video, for the open-frame build. [Back to the main page](../README.md).
+The written version of the assembly guide video, for the open-frame build. [Watch the video](https://youtu.be/C42VrdyJV8w) · [Back to the main page](../README.md).
 
 > Part and screw quantities were counted from the CAD model. Check them against your own build before ordering.
 
