@@ -1,0 +1,23 @@
++---------------------------------+-------+
+| Part Number                     |   QTY |
+|---------------------------------+-------|
+| Basement Body                   |     1 |
+| CPU Duct Comb                   |     1 |
+| Cable Ducts                     |     1 |
+| Enclosure Back Plate            |     1 |
+| Enclosure Corner Edge Connector |    24 |
+| Enclosure Front Intake          |     1 |
+| GPU Duct Comb                   |     1 |
+| Mobo Duct Comb                  |     1 |
+| Mobo Tray Tube Clamp            |     6 |
+| Motherboard Tray Mount          |     9 |
+| New Enclosure Corner + Cap      |     8 |
+| New Enclosure Edge              |    12 |
+| PSU Mounts                      |     2 |
+| Rad Fan Mount                   |     8 |
+| Rad Loom Holder                 |     3 |
+| Sata Comb                       |     1 |
+| Splt Loom Bushing 2.0           |     3 |
+| Tube Corner Joint               |     8 |
+| Vertical GPU Mount              |     1 |
++---------------------------------+-------+

@@ -1,0 +1,92 @@
+!purchase     
+Frame Height Tube
+Carbon Fiber Tube 25 OD 23 ID 430 Length
+Frame Length Tube
+Carbon Fiber Tube 25 OD 23 ID 430 Length
+Frame Width Tube
+Carbon Fiber Tube 25 OD 23 ID 130 Length
+moboTube
+Carbon Fiber Tube 10 OD 8 ID 442 Length
+USB Audio Hub
+USB Audio Hub 3.5mm Type A Type C
+fan 92mm
+92MM x 25MM Fan With Plastic Thread Screws. PWM 4 Pin
+ASME/ANSI B18.3.5M - M3x8(2)
+M3 x 8MM Flat Head Screw
+ANSI B18.3.1M - M3x0.5 x 8, FSHCSM
+M3 X 8MM Socket Head Cap Screw
+ANSI B18.3.1M - M3x0.5 x 16, FSHCSM
+M3 X 16MM Socket Head Cap Screw
+ANSI B18.3.1M - M3x0.5 x 20, FSHCSM
+M3 X 20MM Socket Head Cap Screw
+ANSI B18.3.1M - M3x0.5 x 25, FSHCSM
+M3 X 25MM Socket Head Cap Screw
+ANSI B18.3.1M - M3x0.5 x 30, FSHCSM
+M3 X 30MM Socket Head Cap Screw
+ANSI B18.3.1M - M3x0.5 x 60, FSHCSM
+M3 X 60MM Socket Head Cap Screw
+AS 1420 - 1973 - M5 x 30
+M5 X 30MM Socket Head Cap Screw
+AS 1420 - 1973 - M5 x 35
+M5 X 35MM Socket Head Cap Screw
+ANSI B18.3 - No. 6 - 32 UNC - 1/4 HS HCS
+6-32 UNC 0.25 IN Socket Head Cap Screw
+ANSI B18.3 - No. 6 - 32 UNC - 1 1/4 HS HCS
+6-32 UNC 1.25 IN Socket Head Cap Screw
+DIN 125 - A 3.2
+Washer ID 3.2 OD 7.0 Thick 0.5
+M3 Threaded Insert
+M3 Threaded Insert OD 5mm Length 6mm
+M5 Threaded Insert
+M5 Threaded Insert OD 7mm Length 8mm
+6-32 UNC Threaded Insert  OD 5.5mm Length 8mm
+6-32 UNC Threaded Insert  OD 5.5mm Length 8mm
+6-32 UNC Threaded Insert
+6-32 UNC Threaded Insert 6MMM OD
+!print
+1
+Mobo Duct Comb
+2
+GPU Duct Comb
+3
+CPU Duct Comb
+Basement Body
+Basement Body
+Cable Ducts
+Cable Ducts
+Feet
+Feet
+Horizontal GPU Mount
+Horizontal GPU Mount
+Vertical GPU Mount Parametric
+Vertical GPU Mount
+IO Box
+IO Box
+Mobo Tray Tube Clamp
+Mobo Tray Tube Clamp
+Motherboard Tray Mount
+Motherboard Tray Mount
+PSU Mounts
+PSU Mounts
+Rad Fan Mount
+Rad Fan Mount
+Rad Loom Holder
+Rad Loom Holder
+Sata Comb
+Sata Comb
+Splt Loom Bushing 2.0
+Splt Loom Bushing 2.0
+Tube Corner Joint
+Tube Corner Joint
+Fan Knob
+Fan Knob
+New Enclosure Corner
+New Enclosure Corner + Cap
+New Enclosure Edge
+New Enclosure Edge
+Enclosure Corner Edge Connector
+Enclosure Corner Edge Connector
+Enclosure Back Plate
+Enclosure Back Plate
+Enclosure Front Intake
+Enclosure Front Intake

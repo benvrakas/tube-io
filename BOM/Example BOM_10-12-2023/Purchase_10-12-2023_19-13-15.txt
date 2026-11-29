@@ -1,0 +1,21 @@
++-------------------------------------------------------+-------+
+| Part Number                                           |   QTY |
+|-------------------------------------------------------+-------|
+| 6-32 UNC 0.25 IN Socket Head Cap Screw                |    12 |
+| 6-32 UNC 1.25 IN Socket Head Cap Screw                |    12 |
+| 92MM x 25MM Fan With Plastic Thread Screws. PWM 4 Pin |     2 |
+| Carbon Fiber Tube 10 OD 8 ID 442 Length               |     3 |
+| Carbon Fiber Tube 25 OD 23 ID 130 Length              |     4 |
+| Carbon Fiber Tube 25 OD 23 ID 430 Length              |     8 |
+| M3 Threaded Insert OD 5mm Length 6mm                  |   309 |
+| M3 X 16MM Socket Head Cap Screw                       |    73 |
+| M3 X 20MM Socket Head Cap Screw                       |     6 |
+| M3 X 25MM Socket Head Cap Screw                       |     8 |
+| M3 X 60MM Socket Head Cap Screw                       |     3 |
+| M3 X 8MM Socket Head Cap Screw                        |   111 |
+| M3 x 8MM Flat Head Screw                              |   115 |
+| M5 Threaded Insert OD 7mm Length 8mm                  |    30 |
+| M5 X 30MM Socket Head Cap Screw                       |     6 |
+| M5 X 35MM Socket Head Cap Screw                       |    24 |
+| Washer ID 3.2 OD 7.0 Thick 0.5                        |    13 |
++-------------------------------------------------------+-------+
