@@ -45,18 +45,43 @@ The build shown step by step in the guide.
 
 ## The enclosed build
 
-The same case closed up with glass panels, with a hardline water loop. These are renders.
+The same case closed up with magnetic glass panels, with a hardline water loop.
+
+### In real life
+
+The finished enclosed case on the desk. Click a clip to play the full video.
+
+<table>
+<tr>
+<td align="center"><a href="media/real/videos/enclosed-3-panel-opening.mp4"><img src="media/real/videos/enclosed-3-panel-opening.webp" alt="Opening the front panel"></a><br>Front panel</td>
+<td align="center"><a href="media/real/videos/enclosed-2-front-fans.mp4"><img src="media/real/videos/enclosed-2-front-fans.webp" alt="Front fans and top glass"></a><br>Front fans</td>
+<td align="center"><a href="media/real/videos/enclosed-1-top-io-and-loop.mp4"><img src="media/real/videos/enclosed-1-top-io-and-loop.webp" alt="Top glass panel lifting off"></a><br>Top glass</td>
+<td align="center"><a href="media/real/videos/enclosed-4-glass-lit.mp4"><img src="media/real/videos/enclosed-4-glass-lit.webp" alt="Lit front panel"></a><br>Lit panel</td>
+<td align="center"><a href="media/real/videos/enclosed-5-inside-tour.mp4"><img src="media/real/videos/enclosed-5-inside-tour.webp" alt="Tour of the inside"></a><br>Inside</td>
+</tr>
+</table>
+
+| | |
+| --- | --- |
+| <img src="media/real/photos/enclosed-outdoors-three-quarter.jpg" width="100%" alt="Enclosed case outdoors, three-quarter view"> | <img src="media/real/photos/enclosed-outdoors-side.jpg" width="100%" alt="Enclosed case outdoors, side view"> |
+| <img src="media/real/photos/enclosed-desk-front.jpg" width="100%" alt="Enclosed case on the desk, front"> | <img src="media/real/photos/enclosed-desk-rear.jpg" width="100%" alt="Enclosed case on the desk, rear"> |
+| <img src="media/real/photos/enclosed-loop-and-fans.jpg" width="100%" alt="Hardline loop and fans"> | <img src="media/real/photos/enclosed-io-box.jpg" width="100%" alt="Top IO box"> |
+| <img src="media/real/photos/enclosed-duct-and-loop.jpg" width="100%" alt="Cable duct and loop"> | <img src="media/real/photos/enclosed-pump-and-reservoir.jpg" width="100%" alt="Pump and reservoir"> |
+
+These photos were taken with the glass panels off.
+
+### Renders
 
 <div align="center">
 
-<img src="media/animations/enclosed-1-assembly.webp" width="80%" alt="Panels fitting onto the enclosed build">
+<img src="media/animations/enclosed-1-assembly.webp" width="80%" alt="Render: panels fitting onto the enclosed build">
 
 </div>
 
 | | |
 | --- | --- |
-| <img src="media/renders/enclosed-hero.jpg" width="100%" alt="Enclosed build"> | <img src="media/renders/enclosed-loop.jpg" width="100%" alt="Water loop"> |
-| <img src="media/renders/enclosed-glass.jpg" width="100%" alt="Inside the glass"> | <img src="media/renders/enclosed-water-block.jpg" width="100%" alt="Graphics card water block"> |
+| <img src="media/renders/enclosed-hero.jpg" width="100%" alt="Render: enclosed build"> | <img src="media/renders/enclosed-loop.jpg" width="100%" alt="Render: water loop"> |
+| <img src="media/renders/enclosed-glass.jpg" width="100%" alt="Render: inside the glass"> | <img src="media/renders/enclosed-water-block.jpg" width="100%" alt="Render: graphics card water block"> |
 
 ## Parts and hardware
 
