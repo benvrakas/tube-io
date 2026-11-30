@@ -86,7 +86,6 @@ own build before ordering. The [assembly guide](docs/ASSEMBLY_GUIDE.md) breaks t
 | M3 x 8 flat countersunk screw | 99 |
 | M3 x 16 socket head screw | 55 |
 | M3 x 25 socket head screw | 8 |
-| M4 x 20 button head screw | 4 |
 | M5 x 30 socket head screw | 6 |
 | M5 x 35 socket head screw | 24 |
 | 6-32 x 1-1/4 in screw | 12 |

@@ -43,27 +43,21 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 
 **Tools:** soldering iron, hex key
 
-**Face inserts**
-
-- The eight corner joints hold the frame tubes together.
-
-**Assemble**
-
-- The wedges sit inside the three tube sockets.
-
 **Corner joint wedges**
 
 - Each corner joint takes three printed wedges.
-- Seat it flush; let the PETG cool.
 - Press an M5 threaded insert into each wedge with a soldering iron.
+- Leave the insert 1 mm proud. If the tip sticks, twist it counterclockwise to free it.
 
 **Face inserts**
 
+- The eight corner joints hold the frame tubes together.
 - Three M3 threaded inserts go into the outer face of every joint.
 
 **Assemble**
 
-- Thread an M5 screw in backward to clear melted plastic from the hole.
+- The wedges sit inside the three tube sockets.
+- Thread an M5 screw in to clear melted plastic from the threads.
 - All eight joints, inserts in.
 
 ## 04 Mount inserts
@@ -89,14 +83,7 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 **Motherboard tray mounts**
 
 - Press inserts into both bosses of every motherboard tray mount.
-
-**PSU mounts**
-
-- The two PSU mounts hold the power supply.
-
-**Rad fan mounts**
-
-- Then the rad fan mounts.
+- Press each part on a flat surface to square up its inserts.
 
 **Feet**
 
@@ -105,6 +92,13 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 **Rad fan mounts**
 
 - Rad fan mounts clamp around the front frame tubes.
+- The video shows an older version of the rad fan mounts.
+- Three of the eight take a side insert for cable management.
+- The current version of the rad fan mount does not have these two inserts.
+
+**PSU mounts**
+
+- The two PSU mounts hold the power supply.
 
 ## 05 Basement and IO box inserts
 
@@ -129,15 +123,18 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 **Horizontal GPU mount**
 
 - The horizontal GPU mount takes a row of inserts.
+- Don't push them too far through.
+- Twist and pull to free the iron.
 
 **IO box**
 
 - The IO box holds the power button and ports.
+- Near an edge, press any bulged plastic back flat with metal or wood.
 - Every boss on the IO box takes an insert.
 
 **IO box tube clamps**
 
-- Both IO box tube clamps take inserts.
+- The tube clamps are separate, so the IO box can be mounted other ways.
 
 ## 06 Cable duct inserts
 
@@ -157,22 +154,18 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 **Cable duct plates**
 
 - The cable ducts are built from flat plates and thin walls.
-- Hold small tabs flat.
 
 **Cable duct walls**
 
 - The thin walls take inserts in their small bosses.
+- Long walls take inserts end to end.
 - Back thin walls with a wood block.
 - Each wall boss takes one M3 insert.
-- Long walls take inserts end to end.
+- This curved wall has a saddle with inserts of its own.
 
 **Cable duct frame**
 
 - The large frame takes inserts all the way around.
-
-**Cable duct walls**
-
-- This curved wall has a saddle with inserts of its own.
 
 **3-way connector box**
 
@@ -203,12 +196,24 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 **Curved pieces**
 
 - Three curved pieces: one for the lower duct, two with a cutout for a Mobo tube.
+
+**GPU outlet**
+
+- This corner is the GPU outlet at the bottom of the CPU duct.
+
+**CPU duct**
+
+- Set it aside. Next, the long run of the CPU duct.
+- Do the same for the other side.
+
+**Curved pieces**
+
 - The cutout clears a Mobo tube.
 
 **Join the sections**
 
 - Bolt the duct sections together.
-- Both duct runs, assembled.
+- Both duct runs, assembled. Set them aside for now.
 
 **Duct tube clamps**
 
@@ -226,7 +231,7 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 | IO Box Tube Clamp | printed | ×2 |
 | Power Button | metal | ×1 |
 | Feet | PETG, with TPU pads | ×4 |
-| M3 Screws | × 8, × 16 and × 25 |  |
+| M3 Screws | × 8 and × 16 |  |
 
 **Tools:** hex keys, threadlocker
 
@@ -242,14 +247,11 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 
 - Install the power button, then the port board and its cables.
 - Bolt the tube clamps to the IO box.
+- The IO box, wired.
 
 **Feet**
 
 - Stack each foot with its TPU pad, then screw it together.
-
-**IO box**
-
-- The IO box, wired.
 
 ## 09 Tube frame assembly
 
@@ -269,6 +271,7 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 
 - A screw passes through the middle of the joint into each wedge.
 - Tightening it pulls the wedge inward and spreads the socket.
+- Start each screw in its wedge before sliding on a tube.
 
 **Prepare the joints**
 
@@ -288,10 +291,6 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 
 - Square up the frame, then tighten every wedge screw with a hex key.
 
-**How the joint grips**
-
-- Start each screw in its wedge before sliding on a tube.
-
 ## 10 Motherboard tray assembly
 
 <img src="../media/animations/guide-10-motherboard-tray-assembly.webp" width="800" alt="Motherboard tray assembly animation">
@@ -302,15 +301,11 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 | Motherboard Tray Mount | printed | ×9 |
 | Mobo Tube | carbon fiber, 12 × 442 mm | ×3 |
 | Mobo Tray Tube Clamp | printed | ×6 |
-| M5 × 30 Screw | tube clamps | ×6 |
+| M5 × 30 Screw | tube clamps, with an M3 × 16 each | ×6 |
 | M3 × 16 Screw | tray mounts | ×15 |
-| M3 × 8 Screw | mounts to the board | ×9 |
+| M3 × 8 Screw | mounts to the board, with washers | ×9 |
 
 **Tools:** hex keys
-
-**Mobo tubes**
-
-- Three 12 mm carbon fiber Mobo tubes, 442 mm long, carry the motherboard tray.
 
 **Motherboard tray mounts**
 
@@ -319,6 +314,7 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 
 **Mobo tubes**
 
+- Three 12 mm carbon fiber Mobo tubes, 442 mm long, carry the motherboard tray.
 - Set the motherboard against the ducts and slide the Mobo tubes through the mounts.
 
 **Mobo tray tube clamps**
@@ -341,7 +337,7 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 | Basement Body | with its fan | ×1 |
 | Feet | printed | ×4 |
 | Power Supply | test fit | ×1 |
-| M5 × 30 Screw | tube clamps |  |
+| M3 × 25 Screw | basement clamps | ×8 |
 | M3 × 8 Screw | feet |  |
 
 **Tools:** hex keys
@@ -353,7 +349,12 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 **Basement body**
 
 - Slide the basement into the bottom of the frame.
+- An M3 × 25 screw goes into each basement clamp.
 - Tighten the mounts evenly from end to end.
+
+**Power supply**
+
+- Test fit the power supply. It is the stop the other modules butt up against.
 
 **Butt up to the power supply**
 
@@ -363,10 +364,6 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 **Feet**
 
 - Bolt the feet to the underside.
-
-**Power supply**
-
-- Test fit the power supply. It is the stop the other modules butt up against.
 
 ## 12 Radiator and cooler assembly
 
@@ -381,6 +378,7 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 | IO Box | on the top front tube | ×1 |
 | 6-32 × 1-1/4 in Screw | fans to radiator | ×12 |
 | 6-32 × 1/4 in Screw | rad fan mounts | ×10 |
+| M3 × 16 Screw | rad fan mount clamps | ×12 |
 
 **Tools:** hex keys, screwdriver
 
@@ -408,6 +406,10 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 
 - Seat the IO box on the top front tube.
 
+**CPU duct clamp**
+
+- Close the CPU duct's clamp on the top tube.
+
 ## 13 Graphics card and cable assembly
 
 <img src="../media/animations/guide-13-graphics-card-and-cable-assembly.webp" width="800" alt="Graphics card and cable assembly animation">
@@ -418,7 +420,7 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 | Graphics Card | ASUS TUF RTX 4070 Ti | ×1 |
 | M.2 Drive | with its cover | ×1 |
 | Fan Controller | in the basement | ×1 |
-| Cable Combs | CPU, GPU and Mobo | ×3 |
+| Cable Combs | CPU and Mobo duct | ×2 |
 | SATA Comb | printed | ×1 |
 | Power Cables | sleeved |  |
 
@@ -434,25 +436,35 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 
 **Graphics card**
 
-- Seat the graphics card, then screw it to the mount.
+- Seat the graphics card in its slot.
+- Screw the card's bracket to the GPU mount.
 - Slide the GPU mount along the tube to set the card perpendicular to the board.
+- Then tighten the mount.
 
-**Processor power**
+**RAM**
 
-- Run the processor power cable along the top of the motherboard.
+- Press the RAM into its slots.
 
-**Cable combs**
+**CPU power**
 
-- The CPU cable comb slides on to keep the wires in order.
+- The CPU 8-pin comes up the tall CPU duct to the top of the board.
+- Plug it in at the top of the motherboard.
+- The CPU comb: a comb body, and bars that sandwich the wires into it.
+- Press each wire into its slot in the comb body.
+- Then screw the comb to the end of the duct.
+- Tighten the comb screws at the top of the board.
+- Fit the upper comb bar over the wires.
 
-**Graphics card power**
+**24-pin**
 
-- Route the graphics card power cables.
-- A comb bolts them in place at the GPU duct.
+- Plug in the 24-pin at the board edge, where the Mobo duct ends.
+- Comb bars sandwich the 24-pin wires into the comb body.
+- Screw the comb bars down.
 
-**Motherboard power**
+**SATA**
 
-- Route the motherboard power cable through its combs.
+- Run the SATA leads behind the tray, along the Mobo duct.
+- The SATA comb screws to the side of the Mobo duct.
 
 **Basement**
 
@@ -474,14 +486,14 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 | Hard Drive | TPU bumpers, drive bay cover | ×1 |
 | Basement Panel | printed | ×1 |
 | Rad Loom Holder | printed | ×3 |
-| M4 × 20 Screw | button head | ×4 |
+| 6-32 × 1/4 in Screw | PSU to its mounts, included with the PSU | ×4 |
 | M3 Screws | covers, mounts and panel |  |
 
 **Tools:** hex keys, screwdriver
 
-**Cable duct routing**
+**GPU power**
 
-- Lay the cables into the open ducts.
+- The GPU 8-pins leave the GPU comb and drop through the lower duct into the basement.
 
 **Cable duct covers**
 
@@ -493,9 +505,13 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 
 - Close the clamps on the rear tube.
 
-**Cooler display**
+**Top tube clamp**
 
-- Fit the display onto the cooler.
+- Close the last clamp on the top tube.
+
+**Basement leads**
+
+- Route the power supply leads into the basement.
 
 **Last leads**
 
@@ -504,7 +520,7 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 **Power supply**
 
 - Gather the cables in the basement.
-- Connect the cables, then slide the power supply back in.
+- Plug the leads into the power supply, then slide it in from the end.
 
 **PSU mounts**
 
@@ -516,17 +532,17 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 - Then the drive bay cover.
 - Connect its data and power cables.
 
-**Rad loom holders**
-
-- Rad Loom Holders screw onto the rad fan mounts to carry the loom.
-
-**Top tube clamp**
-
-- Close the last clamp on the top tube.
-
 **Basement panel**
 
 - Close the underside of the basement with its panel.
+
+**Cooler display**
+
+- Fit the display onto the cooler.
+
+**Rad loom holders**
+
+- Rad Loom Holders screw onto the rad fan mounts to carry the loom.
 
 ## 15 IO wiring assembly
 
@@ -544,38 +560,58 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 
 **Tools:** scissors, hex keys
 
+**IO box cables**
+
+- Route the USB, audio and power button cables out of the IO box.
+
 **Split loom bushings**
 
 - A split loom bushing goes where the cables leave the IO box.
-- Push the loom into its bushing; the clasp ring slides over to lock it.
-
-**Split loom**
-
-- Trim the loom to length with scissors.
-
-**3-way connector box**
-
-- The split loom 3-way connector box and two bushings.
-
-**Duct bushings**
-
-- Bushings hold the loom where it enters the duct.
-
-**End cap**
-
-- A split loom end cap closes the free end.
-
-**Fan leads**
-
-- Gather the fan and lighting leads behind the graphics card.
 
 **Close the IO box**
 
 - Tuck the leads into the IO box, then attach its lid.
 
+**Split loom**
+
+- Run the loom down from the IO box.
+
+**Split loom bushings**
+
+- Push the loom into its bushing; the clasp ring slides over to lock it.
+
+**End cap**
+
+- A split loom end cap closes the free end.
+
+**Split loom guides**
+
+- Press the loom into the guides on the rear tube.
+
+**Split loom**
+
+- Trim the loom to length with scissors.
+
+**Fan wires**
+
+- Push the fan wires into the split loom.
+
+**Header leads**
+
+- Plug the motherboard header leads in under the graphics card.
+- Gather the header and fan leads under the graphics card.
+
 **Last runs**
 
 - Route the remaining loom below the graphics card.
+
+**Duct bushings**
+
+- Bushings hold the loom where it enters the duct.
+
+**3-way connector box**
+
+- The split loom 3-way connector box and two bushings.
 
 **Connecting the looms**
 
