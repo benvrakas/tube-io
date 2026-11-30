@@ -1,6 +1,6 @@
 # Assembly guide
 
-The written version of the assembly guide video, for the open-frame build. [Watch the video](https://youtu.be/C42VrdyJV8w) · [Back to the main page](../README.md).
+The written version of the assembly guide video, for the open-frame build. [Watch the video](https://youtu.be/bwY-k43wfYc) · [Back to the main page](../README.md).
 
 > Part and screw quantities were counted from the CAD model. Check them against your own build before ordering.
 
@@ -319,7 +319,7 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 
 **Mobo tray tube clamps**
 
-- Add the second half of each Mobo tray tube clamp.
+- Add the second half of each Mobo tray tube clamp. The bottom clamp must butt right up against the motherboard tray mount.
 - Tighten the M3 screws along all three Mobo tubes.
 
 **Into the frame**
@@ -344,13 +344,13 @@ The written version of the assembly guide video, for the open-frame build. [Watc
 
 **Cable ducts**
 
-- Bolt the duct assembly to the lower frame tubes.
+- Bolt the basement clamps to the basement around the frame tubes.
 
 **Basement body**
 
 - Slide the basement into the bottom of the frame.
 - An M3 × 25 screw goes into each basement clamp.
-- Tighten the mounts evenly from end to end.
+- Bolt the duct assembly to the basement.
 
 **Power supply**
 

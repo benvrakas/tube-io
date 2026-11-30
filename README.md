@@ -18,9 +18,9 @@ the geometry is published as **STEP** files that open in CAD tools and import in
 
 <div align="center">
 
-<a href="https://youtu.be/C42VrdyJV8w"><img src="media/photos/side-ducts.jpg" width="80%" alt="Watch the assembly guide on YouTube"></a>
+<a href="https://youtu.be/bwY-k43wfYc"><img src="media/photos/side-ducts.jpg" width="80%" alt="Watch the assembly guide on YouTube"></a>
 
-**[▶ Watch the full assembly guide on YouTube](https://youtu.be/C42VrdyJV8w)**
+**[▶ Watch the full assembly guide on YouTube](https://youtu.be/bwY-k43wfYc)**
 
 </div>
 
@@ -92,6 +92,13 @@ own build before ordering. The [assembly guide](docs/ASSEMBLY_GUIDE.md) breaks t
 | 6-32 x 1/4 in screw | 10 |
 | M3 washer | 17 |
 
+Where the less obvious screws go (from the CAD sub-assemblies):
+
+- **Mobo tray tube clamps (6):** one M5 x 30 and one M3 x 16 each.
+- **Basement clamps (8):** one M3 x 25 each, fitted sideways above and below the bottom frame tubes.
+- **Power supply:** four of the 6-32 x 1/4 in screws hold it to its mounts. They come with the power supply.
+  The mounts bolt to the tubes with M3 x 16.
+
 **Tools:** soldering iron (for the inserts), hex keys, screwdriver, medium-strength threadlocker, scissors,
 and a wood block to back thin walls.
 
@@ -121,6 +128,12 @@ The ducts and combs are parametric in the CPU, GPU and motherboard connector pin
 
 - `Cable Ducts CPU{8,12,16} GPU{8,12,16,24} Mobo24.step`: the full duct set for each CPU and GPU pin count, with the 24 pin motherboard connector.
 - `Cable Duct Comb {8,12,16,20,24}pin.step` and `Cable Comb External {8,12,16,20,24}pin.step`: wire combs for each pin count.
+
+Where each connector runs in the open-frame build:
+
+- **CPU duct** (the tall vertical run): the CPU 8-pin comb at the top, the GPU power outlet comb at the bottom.
+- **Motherboard duct** (the hook): the 24-pin comb at the hook end, the SATA comb on the leg side.
+- Each comb is a comb body plus comb bars: the wires sit in the body and the bars clamp them in place.
 
 ## Front panel
 
